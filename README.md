@@ -1,5 +1,5 @@
 
-#SHARIQA
+# SHARIQA
 💫 Hi 👋, I'm Shariqa Rasheed
 A B.Tech 3rd-year student specializing in AI & ML from India
 
